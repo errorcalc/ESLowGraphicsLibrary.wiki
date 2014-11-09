@@ -8,7 +8,7 @@ This lib use in my demo “n.29”:
 [http://www.pouet.net/prod.php?which=64031](http://www.pouet.net/prod.php?which=64031)
 
 ## Many Sample
-
+'''
 \#include "Graphics.h"
 
 \#define clBlack 0
@@ -33,7 +33,7 @@ main(void)
 
   return 0;
 }
-
+'''
 
 ## It’s Simple!
 
