@@ -9,11 +9,11 @@ This lib use in my demo “n.29”:
 
 ## Many Sample
 
-`#include "Graphics.h"`
+`#include "Graphics.h"
 
-`#define clBlack 0`
-`#define clWhite 1`
-`#define clInvert 2`
+`#define clBlack 0
+`#define clWhite 1
+`#define clInvert 2
 
 `main(void)`
 `{`
