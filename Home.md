@@ -9,31 +9,29 @@ This lib use in my demo “n.29”:
 
 ## Many Sample
 
-'\#include "Graphics.h"
+`#include "Graphics.h"`
 
-\#define clBlack 0
-\#define clWhite 1
-\#define clInvert 2
+`#define clBlack 0`
+`#define clWhite 1`
+`#define clInvert 2`
 
+`main(void)`
+`{`
+  `PBitMap BitMap;`
 
-main(void)
-{
-  PBitMap BitMap;
+  `BitMap = esCreateBitMap(100, 100, pf1bit);`
 
-  BitMap = esCreateBitMap(100, 100, pf1bit);
+  `esClear(BitMap, clWhite);// fill canvas`
+  `esDrawRect(BitMap, 0, 0, 99, 99, clBlack);`
+  `esFillElipse(BitMap, 0, 0, 99, 99, clBlack);`
+  `esFillRect(BitMap, 0, 0, 99, 49, clInvert);`
 
-  esClear(BitMap, clWhite);// fill canvas
-  esDrawRect(BitMap, 0, 0, 99, 99, clBlack);
-  esFillElipse(BitMap, 0, 0, 99, 99, clBlack);
-  esFillRect(BitMap, 0, 0, 99, 49, clInvert);
+  `YourSystemDrawToScreenFunction(BitMap);// <- Write you!`
 
-  YourSystemDrawToScreenFunction(BitMap);// <- Write you!
+  `esFreeBitMap(BitMap);`
 
-  esFreeBitMap(BitMap);
-
-  return 0;
-}'
-
+  `return 0;`
+`}`
 
 ## It’s Simple!
 
