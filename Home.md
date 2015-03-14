@@ -24,7 +24,7 @@ main(void)
 
   esClear(BitMap, clWhite);// fill canvas
   esDrawRect(BitMap, 0, 0, 99, 99, clBlack);
-  esFillElipse(BitMap, 0, 0, 99, 99, clBlack);
+  esFillEllipse(BitMap, 0, 0, 99, 99, clBlack);
   esFillRect(BitMap, 0, 0, 99, 49, clInvert);
 
   YourSystemDrawToScreenFunction(BitMap);// <- Write you!
